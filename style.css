@@ -1,0 +1,52 @@
+        *{margin: 0;padding: 0;box-sizing: border-box;}
+        html,body{width: 100%;font-family:'League Spartan',sans-serif ;min-height: 100vh;scrollbar-width: none;}
+
+        main{min-height: 100vh;padding-inline:0.7rem;padding-block:5rem ;display: grid;gap: 2rem;margin-block: auto;}
+
+        header{display: flex;flex-direction: column;text-align: center;align-items: center;gap: 2rem;}
+
+            h1{color: hsl(300, 43%, 22%);line-height: 1.9rem;font-size: 2.6rem;}
+
+            .FirstP{color:hsl(303, 10%, 53%);}
+
+            .Stats{width: 100%;display: grid;gap: 1rem;grid-template-columns: repeat(1,1fr);font-weight: 700;}
+
+            .StatsBoxes{background-color: hsl(300, 24%, 96%);border-radius: 0.5rem;height: 3.5rem;display: grid;place-content: center;}
+
+            .StarStyling{width: 1rem;}
+
+            p{color: hsl(0, 0%, 100%)}
+
+        .GridContainer{width:100%;display: grid;grid-template-columns: repeat(1,1fr);grid-template-rows: repeat(3,1fr);height: 100%;gap: 1rem;}
+
+            img{width: 3rem;border-radius: 100%;}
+
+            article{padding:1.5rem;background-color: hsl(300, 43%, 22%);border-radius: 0.5rem;display: grid;gap:1rem;}
+
+            .ImageNameContent{display: flex;gap:1rem;align-items: center;}
+
+            h4{color:white ;}
+
+            p{color: hsl(0, 0%, 100%)}
+
+            span{color: hsl(333, 80%, 67%);font-weight:400 ;}
+            
+        
+        @media(min-width:500px){
+            main{max-width: 500px;margin-inline: auto;}
+            .Stats{width:100%}
+            .StatsBoxes{width:70%}
+            .StatsThirdBox{display: flex;flex-direction: column;justify-self: end;}
+            .StatsSecondBox{display: flex;flex-direction: column;justify-self: center;}}
+
+        @media(min-width:1000px){
+            header{display: flex;flex-direction: row;}main{padding:3rem;padding-inline: 7rem;max-width: 1300px;margin-inline: auto;}
+            .GridContainer{grid-template-columns: repeat(3,1fr);grid-template-rows: 1fr;}
+            .Context{max-width: 20rem;text-align: left;}.Stats{max-width:25rem;}
+            .StatsBoxes{width:70%;}
+            header{justify-content: space-between;}
+            .StatsThirdBox{display: flex;flex-direction: column;justify-self: end;}
+            .StatsSecondBox{display: flex;flex-direction: column;justify-self: center;}
+            .ArticleFirstBox{height:15rem;}
+            .ArticleSecondBox{height:15rem;place-self: center;}
+            .ArticleThirdBox{height:15rem;place-self: end}}
